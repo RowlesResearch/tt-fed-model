@@ -8,3 +8,10 @@
 - Carried lessons from chip one baked in from the start: same-edge decision semantics documented in both RTL and model; testbench reads settle 1 us past the edge.
 - Byline: Shaun M. Rowles (profile-remediation name standard).
 - Hours: ~1. Dollars: $0 (tile purchase pending, owner).
+
+## 2026-08-01 — session 1 (cont.): ALL GREEN FIRST TRY
+- Design push: test (RTL+GL) + gds + docs all green on the first run — the
+  chip-one lessons (same-edge semantics, settle-past-edge reads) paid off.
+- ~13% utilization: the 2006 model is a fraction of the regime classifier's
+  footprint. Five registers of judgment, as promised.
+- SUBMISSION-READY. Awaiting owner H1 (two tiles) + H4 (both submissions).
