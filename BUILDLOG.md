@@ -15,3 +15,9 @@
 - ~13% utilization: the 2006 model is a fraction of the regime classifier's
   footprint. Five registers of judgment, as promised.
 - SUBMISSION-READY. Awaiting owner H1 (two tiles) + H4 (both submissions).
+
+## 2026-08-01 — SUBMITTED
+- Shuttle TTSKY26c (SKY130). Submission created in the Tiny Tapeout app by owner; confirmation email received 18:11 ("Your project submission to Tiny Tapeout SKY 26c: The Fed Model (F1/F2)").
+- Submitted repo state: commit d93b302. 494 cells, ~13% utilization.
+- Purchase: 2 tiles + 2 demo boards (owner). Chips ~2027-03-27, delivery ~2027-05-12; shipping-address email watch armed (HUGINN LANE_GH).
+- Two decades after the rule was written, it has a tape-out date.
